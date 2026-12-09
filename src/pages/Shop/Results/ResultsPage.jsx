@@ -307,7 +307,7 @@ const ResultsPage = () => {
     title:       shop ? `${shop.name} — Available Now | BookieBuddy` : undefined,
     description: shop ? `See what's available to rent at ${shop.name}. Filter by date and book instantly on BookieBuddy.` : undefined,
     image:       shop?.img || undefined,
-    url:         shop ? `https://www.bookiebuddy.in${window.location.pathname}` : undefined,
+    url:         shop ? `https://bookiebuddy.in${window.location.pathname}` : undefined,
   });
 
   const doFetch = useCallback((filterOverrides = {}, newBase = null) => {

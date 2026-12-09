@@ -114,7 +114,7 @@ export default async function handler(req, res) {
   }
 
   const isResults = results === '1';
-  const pageUrl   = `https://www.bookiebuddy.in${origPath || '/'}`;
+  const pageUrl   = `https://bookiebuddy.in${origPath || '/'}`;
 
   const meta = {
     title: isResults

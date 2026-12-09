@@ -45,7 +45,7 @@ const ShopPage = () => {
     title:       shop ? `${shop.name} - Check available items` : undefined,
     description: shop ? `Check out our latest items from ${shop.name} — by Bookie Buddy the rentals platform` : undefined,
     image:       shop?.img || undefined,
-    url:         shop ? `https://www.bookiebuddy.in${window.location.pathname}` : undefined,
+    url:         shop ? `https://bookiebuddy.in${window.location.pathname}` : undefined,
   });
 
   if (loading) return <LoadingSpinner />;
@@ -70,7 +70,7 @@ const ShopPage = () => {
 
       <footer className="shop-footer">
         <p>
-          &copy; {new Date().getFullYear()} <a href="https://www.bookiebuddy.in" target="_blank" rel="noopener noreferrer">BookieBuddy</a> — The Rental Management System. All rights reserved.
+          &copy; {new Date().getFullYear()} <a href="https://bookiebuddy.in" target="_blank" rel="noopener noreferrer">BookieBuddy</a> — The Rental Management System. All rights reserved.
         </p>
       </footer>
     </div>
