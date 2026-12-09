@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- BookieBuddy — Rental Management Software in Kerala (canonical home) -->
+  <url>
+    <loc>https://bookiebuddy.in/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Product imagery for Google Image search discovery -->
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Mobiles3.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/phone%20in%20hand.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Stock%20management.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Group%206.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Group%2010.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/donwnload-image.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot3.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot4.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot5.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot6.png</image:loc></image:image>
+    <image:image><image:loc>https://bookiebuddy.in/home/images/Scrnshot7.png</image:loc></image:image>
+  </url>
+
+</urlset>

@@ -8,7 +8,7 @@ const Home = () => {
   return (
     <iframe
       src="/home/index.html"
-      title="BookieBuddy"
+      title="BookieBuddy — Rental Management Software"
       style={{ width: '100%', height: '100vh', border: 'none', display: 'block' }}
     />
   );
