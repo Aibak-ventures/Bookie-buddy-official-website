@@ -30,18 +30,30 @@ function removeMeta(attr, key) {
   if (el) el.remove();
 }
 
-function setFavicon(rel, href, type, sizes) {
-  let el = document.querySelector(`link[rel="${rel}"]${sizes ? `[sizes="${sizes}"]` : ''}`);
-  if (!el) {
-    el = document.createElement('link');
-    el.rel = rel;
-    if (type) el.type = type;
-    if (sizes) el.sizes = sizes;
+const ICON_SELECTOR = 'link[rel~="icon"], link[rel="apple-touch-icon"]';
+
+/**
+ * Point EVERY favicon link (icon, shortcut icon, apple-touch-icon, all sizes)
+ * at `href`, so no stale icon can win the browser's selection.
+ * Returns a function that restores the original hrefs.
+ */
+function swapAllFavicons(href) {
+  const links = [...document.querySelectorAll(ICON_SELECTOR)];
+  if (!links.length) {
+    const el = document.createElement('link');
+    el.rel = 'icon';
     document.head.appendChild(el);
+    links.push(el);
   }
-  const prev = el.href;
-  el.href = href;
-  return prev;
+  const prev = links.map((el) => [el, el.getAttribute('href'), el.getAttribute('type')]);
+  links.forEach((el) => {
+    el.setAttribute('href', href);
+    el.removeAttribute('type'); // let the browser sniff (shop logos may be jpg/webp)
+  });
+  return () => prev.forEach(([el, h, t]) => {
+    if (h !== null) el.setAttribute('href', h); else el.removeAttribute('href');
+    if (t !== null) el.setAttribute('type', t);
+  });
 }
 
 /**
@@ -124,24 +136,14 @@ export function usePageMeta({ title, description, image, url } = {}) {
       restores.push(() => prev !== null ? setMeta('name', 'twitter:description', prev) : removeMeta('name', 'twitter:description'));
     }
 
-    // --- favicons — convert to data: URL via canvas (bypasses cross-origin block) ---
+    // --- favicons — every icon link → shop logo, upgraded to a canvas data: URL
+    //     once loaded (bypasses cross-origin restrictions on <link rel="icon">) ---
     if (image) {
-      const prevIco   = setFavicon('icon', image);
-      const prevIco32 = setFavicon('icon', image, 'image/png', '32x32');
-      const prevIco16 = setFavicon('icon', image, 'image/png', '16x16');
-      const prevApple = setFavicon('apple-touch-icon', image, null, '180x180');
-      restores.push(() => {
-        setFavicon('icon', prevIco);
-        setFavicon('icon', prevIco32, 'image/png', '32x32');
-        setFavicon('icon', prevIco16, 'image/png', '16x16');
-        setFavicon('apple-touch-icon', prevApple, null, '180x180');
-      });
-      // Re-set with canvas data: URL once image loads — avoids cross-origin rejection
+      let cancelled = false;
+      const restoreIcons = swapAllFavicons(image);
+      restores.push(() => { cancelled = true; restoreIcons(); });
       toFaviconDataUrl(image, 64).then((dataUrl) => {
-        setFavicon('icon', dataUrl);
-        setFavicon('icon', dataUrl, 'image/png', '32x32');
-        setFavicon('icon', dataUrl, 'image/png', '16x16');
-        setFavicon('apple-touch-icon', dataUrl, null, '180x180');
+        if (!cancelled) swapAllFavicons(dataUrl);
       });
     }
 

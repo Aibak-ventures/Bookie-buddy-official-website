@@ -10,6 +10,7 @@
     <priority>1.0</priority>
 
     <!-- Product imagery for Google Image search discovery -->
+    <image:image><image:loc>https://bookiebuddy.in/home/images/og-image.png</image:loc></image:image>
     <image:image><image:loc>https://bookiebuddy.in/home/images/Mobiles3.png</image:loc></image:image>
     <image:image><image:loc>https://bookiebuddy.in/home/images/phone%20in%20hand.png</image:loc></image:image>
     <image:image><image:loc>https://bookiebuddy.in/home/images/Stock%20management.png</image:loc></image:image>
