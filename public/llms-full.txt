@@ -1,0 +1,92 @@
+# BookieBuddy — Full Product Information
+
+> BookieBuddy (Bookie Buddy) is an all-in-one rental management and pre-booking software for rental businesses in Kerala and across India. It runs as an Android and iOS mobile app and helps rental shops manage bookings, availability, inventory, invoices, payments, expenses and reports in one place. Website: https://bookiebuddy.in
+
+## What is BookieBuddy?
+
+BookieBuddy is rental management software built for pre-booking and rental businesses. It replaces register books, spreadsheets and missed phone calls with a simple app that is "as easy to use as WhatsApp". Its headline capability is preventing double bookings: an AI-assisted availability check tells the owner whether an item is free for the requested dates before a booking is confirmed.
+
+BookieBuddy is used by 500+ business owners in 10+ industries. It is developed by Aibak Ventures, a software company based in Kerala, India.
+
+## Who is it for?
+
+Rental and pre-booking businesses, including:
+
+- Bridal dress and bridal jewellery rentals
+- Groom wear rentals
+- Car rentals
+- Bike rentals
+- Cycle rentals
+- Camera rentals
+- Gadget rentals
+- Jewellery rentals
+- Construction tool and equipment hire
+- Resorts
+
+## Features
+
+- **Take bookings in 4 taps** — select products, pick a date, add the customer, confirm.
+- **Upcoming bookings** — view, manage and reschedule bookings; no missed pickups or last-minute rushes.
+- **AI availability check** — avoid double booking with artificial intelligence.
+- **Smart invoicing** — generate professional invoices and share them via WhatsApp and other apps.
+- **WhatsApp auto invoicing** — automatic invoice messages (included on Growth and Premium plans).
+- **Digital ledger** — cash flow, pending payments, auto reminders, balance updates and lifetime earnings.
+- **Stock manager** — track what sells and restock on time.
+- **Stock-out alerts** — real-time alerts when inventory runs low.
+- **Expense tracker** — categorise expenses and see profit/loss in real time.
+- **Real-time reports** — export Excel and PDF reports.
+- **Multi-shop management** — manage multiple shops from a single owner account and dashboard.
+- **Automatic pickup and return reminders** to customers (Premium).
+- **Public online booking page** — each shop gets a shareable web page (https://bookiebuddy.in/shop/...) where customers pick dates, see available items and request a booking via WhatsApp.
+- **Automatic cloud backups**.
+
+## Pricing (Indian Rupees)
+
+All plans are **free for the first year**. After year 1:
+
+| Plan | Price after year 1 | Highlights |
+|---|---|---|
+| Basic (starter) | ₹599/month | Up to 150 stock items, 1 user, 4 years of app updates, 24/7 support, unlimited customers and transactions |
+| Growth (recommended) | ₹899/month | 250 stock items with images, up to 3 users, lifetime updates, booking and sales, WhatsApp auto invoicing (1000 messages for 12 months), full admin access, automatic cloud backups, 24/7 priority support |
+| Premium | ₹1299/month | Unlimited stock items per shop, unlimited users, multi-shop, free desktop app for 12 months, WhatsApp auto invoicing (5000 messages for 12 months), automatic pickup and return reminders, admin access and dashboard analytics, VIP support, lifetime updates |
+
+Extra stock capacity: 150 additional products for ₹1000.
+
+## How to get started
+
+1. Download BookieBuddy from Google Play or the Apple App Store.
+2. Contact the BookieBuddy team (WhatsApp +91 97448 98185) to create your account and shop profile.
+3. Get a demo account with sample data and pre-loaded templates, and start taking bookings. Setup takes under 5 minutes.
+
+## Frequently asked questions
+
+**How quickly can I start using Bookie Buddy?**
+From download to data entry in under 5 minutes: install the app, connect with the team to set up your account, get a demo account with sample data, and explore pre-loaded templates for shops, services and rentals.
+
+**What happens after my first free year?**
+Plans start at ₹599/month, covering secure cloud backups, priority server access and real-time sales and expense analytics — less than ₹17/day.
+
+**I have 200+ products. Will the stock limit work for me?**
+Yes. The base plan includes 150 items. You can add 150 more for ₹1000, with advanced inventory reports (best-sellers, dead stock alerts) and bulk upload via Excel.
+
+**Is my data safe with Bookie Buddy?**
+Yes — bank-level AES-256 encryption, data stored only on India-based servers, and a 30-day backup history to protect against accidental deletion.
+
+**What if I need help using the app?**
+24/7 WhatsApp support with an average response time of 22 minutes.
+
+**Does BookieBuddy prevent double bookings?**
+Yes. The AI availability check confirms an item is free for the requested dates before a booking is made, and the upcoming bookings view shows every scheduled pickup and return.
+
+**Does BookieBuddy work for bridal and groom dress rental shops?**
+Yes. Bridal and groom rental shops are among its main users; customers include bridal rental boutiques and groom wear rental shops in Kerala.
+
+## Contact and links
+
+- Website: https://bookiebuddy.in
+- WhatsApp: +91 97448 98185 (https://wa.me/919744898185)
+- Google Play: https://play.google.com/store/apps/details?id=com.bookingbuddy.bookingapp
+- App Store: https://apps.apple.com/in/app/bookie-buddy/id6740146706
+- Instagram: https://www.instagram.com/bookie_buddy
+- Facebook: https://www.facebook.com/share/1VY5mUNeK7/
+- Developer: Aibak Ventures — https://aibakventures.com

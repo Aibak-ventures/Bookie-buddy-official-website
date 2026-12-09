@@ -104,6 +104,22 @@ When testing: `curl -s -A "WhatsApp/2.0" "https://bookiebuddy.in/shop/name/token
 
 ---
 
+## SEO / AEO / GEO (search + LLM visibility)
+
+| File | Purpose |
+|---|---|
+| `public/sitemap.xml` | Home URL + image sitemap. Bump `<lastmod>` when `public/home/index.html` changes |
+| `public/robots.txt` | Allows all search + AI crawlers (GPTBot, ClaudeBot, PerplexityBot…); blocks `/api/` and `/shop/*/results` |
+| `public/llms.txt`, `public/llms-full.txt` | Plain-text product summary for LLMs — **keep pricing/features in sync with the home page** |
+| `index.html` | JSON-LD (Organization, WebSite, SoftwareApplication, FAQPage) + static crawlable HTML inside `#root` (most AI crawlers don't run JS; hidden for JS browsers, React replaces it) |
+
+- Anything homepage-specific in `index.html` (canonical, JSON-LD, static content) **must** sit between `<!-- bb:home-only:start -->` and `<!-- bb:home-only:end -->` — `api/meta.js` strips those blocks for `/shop/*` so shop pages don't canonicalise to `/`.
+- `api/meta.js` gives bots per-shop title, canonical, `LocalBusiness` JSON-LD and crawlable shop content. Results pages canonicalise to the shop page.
+- **Organization / associated-shops URLs** (token whose `services[]` have `service_ids` arrays — same check as `shopSlice`) must keep their **original title, description and image** (`shop.name` / `shop.img`). `meta.js` returns early for them with no SEO title rewrite, no JSON-LD and no injected body. Don't change this without user approval.
+- If pricing/FAQ changes in `public/home/index.html`, update the JSON-LD + static block in `index.html` and `llms*.txt` too.
+
+---
+
 ## Favicon Behaviour
 
 On `/shop/*` routes, `usePageMeta` swaps all favicon `<link>` tags to the shop's logo (`shop.img`), converted to a `data:` URL via canvas (bypasses cross-origin restrictions). Restores to `/home/favicon.ico` on unmount.
